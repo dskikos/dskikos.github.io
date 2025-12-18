@@ -1,0 +1,23 @@
+body{
+    font-family: AppleGothic;
+}
+h1{
+    font-size: 2em;
+    font-weight: bold;
+}
+p{
+    font-size: 1em;
+    max-width: 500px;
+
+}
+#mainblock{
+    margin-top: 50px;
+    margin-left: 50px;
+}
+a {
+	color:#660000;
+}
+a:hover {
+	color:#400000;
+}
+
